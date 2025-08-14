@@ -261,7 +261,7 @@ export default function ServifyHomePage() {
             </div>
             <div className="flex items-center justify-center space-x-2 sm:space-x-3">
               <MapPin className="h-5 w-5 sm:h-6 sm:w-6" />
-              <span className="text-sm sm:text-lg">PCMC, Pune</span>
+              <span className="text-sm sm:text-lg">Pimpri Chinchwad and Pune</span>
             </div>
           </div>
 
@@ -295,7 +295,7 @@ export default function ServifyHomePage() {
             <span>• Flat Cleaning</span>
           </div>
           <div className="mt-4 sm:mt-6 pt-4 sm:pt-6 border-t border-gray-800 text-xs sm:text-sm text-gray-400">
-            © 2024 Servify Home Services. All rights reserved.
+            © 2025 Servify Home Services. All rights reserved.
           </div>
         </div>
       </footer>
