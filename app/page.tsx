@@ -109,7 +109,7 @@ export default function ServifyHomePage() {
             <span className="block text-teal-600 mt-1">You Can Trust</span>
           </h1>
           <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8 max-w-3xl mx-auto px-2">
-            Providing professional services for a safe and comfortable home environment. From cleaning to repairs, we've
+            Providing professional services for a safe and comfortable home environment. From cleaning to repairs, we&apos;ve
             got your home covered.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4 sm:px-0">
@@ -230,7 +230,7 @@ export default function ServifyHomePage() {
                     ))}
                   </div>
                   <p className="text-gray-600 mb-3 sm:mb-4 italic text-sm sm:text-base flex-grow">
-                    "{testimonial.comment}"
+                  &quot;{testimonial.comment}&quot;
                   </p>
                   <p className="font-semibold text-gray-900 font-heading text-sm sm:text-base">- {testimonial.name}</p>
                 </CardContent>
