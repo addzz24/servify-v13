@@ -43,17 +43,17 @@ const services = [
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
+    name: "Rohan Jain",
     rating: 5,
     comment: "Excellent service! The cleaning team was thorough and professional. Highly recommend!",
   },
   {
-    name: "Mike Chen",
+    name: "Vishal Rane",
     rating: 5,
     comment: "Quick response for our plumbing emergency. Fixed the issue efficiently and at a fair price.",
   },
   {
-    name: "Lisa Rodriguez",
+    name: "Anikt Somwani",
     rating: 5,
     comment: "The pest control service was amazing. No more issues since their treatment!",
   },
