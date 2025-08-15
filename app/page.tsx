@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "Get professional home services in your area. Licensed pest control, electrician, plumbing, and cleaning services. Call 9022747415 for free quote today!",
 }
 
-const PHONE_NUMBER = "9022747415"
+const PHONE_NUMBER = "+91 9022747415"
 const PHONE_LINK = `tel:+91${PHONE_NUMBER}`
 
 const services = [
@@ -130,6 +130,23 @@ export default function ServifyHomePage() {
             >
               View Services
             </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Hot Service Areas */}
+      <section className="py-8 sm:py-12 px-3 sm:px-6 lg:px-8 bg-teal-600 text-white">
+        <div className="max-w-7xl mx-auto text-center">
+          <p className="text-lg sm:text-xl mb-4 sm:mb-6 opacity-90 font-medium">
+            Available across Pimpri Chinchwad and Pune
+          </p>
+          <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-4 sm:mb-6 font-heading">
+            Hot Service Areas We Cover Most:
+          </h2>
+          <div className="flex flex-wrap justify-center gap-3 sm:gap-6 text-base sm:text-lg">
+            <span className="bg-white/20 px-4 py-2 rounded-full font-medium">Pimple Saudagar</span>
+            <span className="bg-white/20 px-4 py-2 rounded-full font-medium">Baner</span>
+            <span className="bg-white/20 px-4 py-2 rounded-full font-medium">Wakad</span>
           </div>
         </div>
       </section>
