@@ -8,7 +8,7 @@ import Image from "next/image"
 export const metadata: Metadata = {
   title: "Servify Home Services - Professional Pest Control, Electrician, Plumbing & Cleaning",
   description:
-    "Get professional home services in your area. Licensed pest control, electrician, plumbing, and cleaning services. Call +919022747415 for free quote today!",
+    "Get professional home services in your area. Licensed pest control, electrician, plumbing, and cleaning services. Call +919022747415 for free quote today!. Hot areas we serve are Pimple Saudagr, Baner, Wakad, Rahatani.",
 }
 
 const PHONE_NUMBER = "+91 9022747415"
