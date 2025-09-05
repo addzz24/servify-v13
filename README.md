@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Servify – Modern Homepage
 
-## Getting Started
+Servify is a **modern, responsive homepage** built with **Next.js, Tailwind CSS, and Shadcn UI**.
+It’s designed to showcase services, testimonials, and brand presence with a **clean, professional design** and smooth UI/UX.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+* ⚡ **Next.js 14 (App Router)** – Server-side rendering & optimized performance
+* 🎨 **Shadcn UI + Tailwind CSS** – Prebuilt components & fully customizable styling
+* 📱 **Responsive Design** – Works seamlessly on desktop, tablet, and mobile
+* 🌙 **Dark/Light Mode** – Theme switcher with persisted preferences
+* 🧩 **Reusable Components** – Modular architecture for easy scaling
+* 🔍 **SEO Friendly** – Meta tags, Open Graph, and clean structure
+
+---
+
+## 📂 Project Structure
+
+```
+servify-homepage/
+├── app/                # Next.js app directory
+│   ├── page.tsx        # Homepage
+│   ├── layout.tsx      # Root layout
+│   └── components/     # Reusable UI components
+├── public/             # Static assets
+├── styles/             # Global styles
+├── package.json        # Project dependencies
+└── README.md           # Documentation
+```
+
+---
+
+## 🛠️ Tech Stack
+
+* [Next.js](https://nextjs.org/) – React framework for production
+* [Tailwind CSS](https://tailwindcss.com/) – Utility-first CSS framework
+* [Shadcn UI](https://ui.shadcn.com/) – Accessible, modern UI components
+* [Lucide Icons](https://lucide.dev/) – Beautiful icons
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repo
+
+```bash
+git clone https://github.com/your-username/servify-homepage.git
+cd servify-homepage
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+# or
+yarn install
+```
+
+### 3️⃣ Run the dev server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit 👉 [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Build for Production
 
-## Learn More
+```bash
+npm run build
+npm run start
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📸 UI Screenshots
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+![Desktop Screenshot](./public/preview1.png) 
 
-## Deploy on Vercel
+![Desktop Screenshot](./public/preview2.png) 
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+![Desktop Screenshot](./public/preview3.png) 
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![Desktop Screenshot](./public/preview4.png) 
+---
+
+## 🤝 Contributing
+
+1. Fork the repo 🍴
+2. Create a branch `feature/your-feature`
+3. Commit changes & push 🚀
+4. Submit a pull request ✨
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
+You’re free to use, modify, and distribute it as long as you include attribution.
+
+---
+
+Would you like me to also **add badges** (like build status, license, Next.js version, etc.) at the top for extra GitHub polish?
