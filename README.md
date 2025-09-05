@@ -64,7 +64,7 @@ yarn install
 npm run dev
 ```
 
-Visit 👉 [http://localhost:3000](http://localhost:3000)
+Visit 👉 [https://servify-v13.vercel.app/](https://servify-v13.vercel.app/)
 
 ---
 
@@ -101,7 +101,3 @@ npm run start
 
 This project is licensed under the **MIT License**.
 You’re free to use, modify, and distribute it as long as you include attribution.
-
----
-
-Would you like me to also **add badges** (like build status, license, Next.js version, etc.) at the top for extra GitHub polish?
